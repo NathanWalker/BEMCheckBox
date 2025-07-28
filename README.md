@@ -1,3 +1,5 @@
+Note: Contains latest from https://github.com/e-ayvaz/BEMCheckBox as well.
+
 # BEMCheckBox
 [![Build Status](https://travis-ci.org/Boris-Em/BEMCheckBox.svg)](https://travis-ci.org/Boris-Em/BEMCheckBox)
 [![Version](https://img.shields.io/cocoapods/v/BEMCheckBox.svg?style=flat)](http://cocoadocs.org/docsets/BEMCheckBox)
@@ -11,23 +13,33 @@
 
 ## Table of Contents
 
-* [**Project Details**](#project-details)  
-  * [Requirements](#requirements)
-  * [License](#license)
-  * [Support](#support)
-  * [Sample App](#sample-app)
-  * [React Native](#react-native)
-  * [NativeScript](#nativescript)
-  * [Xamarin](#xamarin)
-* [**Getting Started**](#getting-started)
-  * [Installation](#installation)
-  * [Setup](#setup)
-* [**Documentation**](#documentation)
-  * [Enabling / Disabling the Checkbox](#enabling--disabling-the-checkbox) 
-  * [Reloading](#reloading)
-  * [Group / Radio Button Functionality](#group--radio-button-functionality)
-  * [Delegate](#delegate)
-  * [Customization](#customization)
+- [BEMCheckBox](#bemcheckbox)
+  - [Table of Contents](#table-of-contents)
+  - [Project Details](#project-details)
+    - [Requirements](#requirements)
+    - [License](#license)
+    - [Support](#support)
+    - [Sample App](#sample-app)
+    - [React Native](#react-native)
+    - [NativeScript](#nativescript)
+    - [Xamarin](#xamarin)
+  - [Getting Started](#getting-started)
+    - [Installation](#installation)
+      - [Swift Package Manager](#swift-package-manager)
+      - [CocoaPods](#cocoapods)
+      - [Carthage](#carthage)
+      - [Manually](#manually)
+    - [Setup](#setup)
+  - [Documentation](#documentation)
+    - [Enabling / Disabling the Checkbox](#enabling--disabling-the-checkbox)
+        - [The `on` Property](#the-on-property)
+        - [`setOn:animated:`](#setonanimated)
+    - [Reloading](#reloading)
+    - [Group / Radio Button Functionality](#group--radio-button-functionality)
+    - [Delegate](#delegate)
+    - [Customization](#customization)
+        - [Apparence Properties](#apparence-properties)
+        - [Animations](#animations)
 
 ## Project Details
 Learn more about the **BEMCheckBox** project, licensing, support etc.
